@@ -48,7 +48,7 @@ class StaffSuratController extends Controller
         $noSurat = SuratPengantar::generateNomorSurat();
 
         return Pdf::loadView('surat.pengantar', compact('pengajuan', 'noSurat'))
-            ->setPaper([0, 0, 595, 935], 'portrait')
+            ->setPaper('A4', 'portrait')
             ->stream('Surat_Pengantar_PKL_' . ($pengajuan->mahasiswa->nim ?? $pengajuan->id) . '.pdf');
     }
 
@@ -112,7 +112,7 @@ class StaffSuratController extends Controller
         $noSurat = SuratPengantar::generateNomorSurat();
 
         return Pdf::loadView('surat.pengantar', compact('pengajuan', 'noSurat'))
-            ->setPaper([0, 0, 595, 935], 'portrait')
+            ->setPaper('A4', 'portrait')
             ->stream();
     }
 
@@ -142,7 +142,7 @@ class StaffSuratController extends Controller
         }
 
         $pdf = Pdf::loadView('staff.surat.bulk_fixed', compact('data'))
-            ->setPaper([0, 0, 595, 935], 'portrait');
+            ->setPaper('A4', 'portrait');
 
         return $pdf->stream('Bulk_Surat_PKL.pdf');
     }
@@ -264,7 +264,7 @@ class StaffSuratController extends Controller
         }
 
         $pdf = Pdf::loadView('staff.surat.bulk_fixed', compact('data'))
-            ->setPaper([0, 0, 595, 935], 'portrait');
+            ->setPaper('A4', 'portrait');
 
         return $pdf->stream('Preview_Bulk_Surat.pdf');
     }

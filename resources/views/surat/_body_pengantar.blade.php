@@ -52,17 +52,17 @@
 
 </div>
 
-<div style="margin-top:10px;"></div>
+<div style="margin-top:6px;"></div>
 
-<p>
+<p class="tujuan">
 Kepada Yth.<br>
 {{ $pengajuan->tempatPkl->nama_tempat }}<br>
 Di tempat
 </p>
 
-<p>Assalaamu’alaikum Wr. Wb.</p>
+<p class="salam">Assalaamu’alaikum Wr. Wb.</p>
 
-<p><b>Dengan hormat,</b></p>
+<p class="salam"><b>Dengan hormat,</b></p>
 
 <p>
 Dengan ini kami beritahukan bahwa sesuai agenda akademik Semester Gasal 
@@ -83,7 +83,7 @@ memberikan izin pelaksanaan PKN bagi mahasiswa berikut:
 </p>
 
 <table class="biodata" width="100%">
-<tr><td width="150">Nama</td><td width="10">:</td><td>{{ $pengajuan->mahasiswa->nama }}</td></tr>
+<tr><td width="108">Nama</td><td width="10">:</td><td>{{ $pengajuan->mahasiswa->nama }}</td></tr>
 <tr><td>NIM</td><td>:</td><td>{{ $pengajuan->mahasiswa->nim }}</td></tr>
 <tr><td>Fakultas</td><td>:</td><td>{{ $pengajuan->mahasiswa->prodi->fakultas->nama }}</td></tr>
 <tr><td>Program Studi</td><td>:</td><td>{{ $pengajuan->mahasiswa->prodi->nama }}</td></tr>
@@ -101,20 +101,17 @@ Demikian surat permohonan ini kami sampaikan. Atas perhatian dan kerja sama
 yang diberikan, kami ucapkan terima kasih.
 </p>
 
-<p>Wassalaamu’alaikum Wr. Wb.</p>
+<p class="salam">Wassalaamu’alaikum Wr. Wb.</p>
 
 <!-- TTD -->
 <div class="ttd">
 <p>Rektor,</p>
-
-<br><br><br>
-
+<div class="ttd-space"></div>
 <p><b>Dr. H. ABDUL GHOFUR, S.E., M.Si.</b></p>
 <p>NIDN. 0723116803</p>
 </div>
 
-<br>
-
+<div class="tembusan">
 <p><b>Tembusan :</b></p>
 <ol>
 <li>Dekan {{ $pengajuan->mahasiswa->prodi->fakultas->nama }}</li>
@@ -122,5 +119,6 @@ yang diberikan, kami ucapkan terima kasih.
 <li>Kaprodi {{ $pengajuan->mahasiswa->prodi->nama }}</li>
 <li>Arsip</li>
 </ol>
+</div>
 
 </div>
